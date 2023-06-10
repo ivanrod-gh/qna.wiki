@@ -1,3 +1,4 @@
 ER-diagram:
 
-![ER-diagram](https://github.com/ivanrod-gh/qna/assets/119335744/30d85e01-6410-45e5-844f-bae7fb1bef23)
+![ER-diagram](https://github.com/ivanrod-gh/qna/assets/119335744/3d966a4a-277d-4f36-8116-1939b55134f6)
+
